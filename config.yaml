@@ -1,0 +1,16 @@
+subreddits:
+  - forhire
+  - hiring
+  - HireaWriter
+  - freelanceWriters
+  - freelanceDevelopers
+  - PythonJobs
+  - remotework
+  - webdev
+  - datascience
+  - MachineLearning
+
+filters:
+  min_score: 1
+  max_age_hours: 48
+  keywords: []
